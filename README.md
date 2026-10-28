@@ -13,3 +13,8 @@ A beginner project created with Python to track expenses and calculatES the rema
 
 ## How to Run
 Run the Python file using Python 3. 
+
+## Concepts Practiced
+- Variables and data types
+- User input
+- Loops and conditional statements
