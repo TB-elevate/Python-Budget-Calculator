@@ -1,7 +1,8 @@
 # Python-Budget-Calculator
 
-A beginner project created with Python to track expenses and calculating the remaining budget.
+A beginner project created with Python to track expenses and calculatES the remaining budget.
 
+## Features
 - Accepts a budget amount from the User.
 
 - Collects the amount of expenses an individual will input
@@ -10,5 +11,5 @@ A beginner project created with Python to track expenses and calculating the rem
 
 - Calculates the remaining budget
 
-**** How to Run ****
+## How to Run
 Run the Python file using Python 3. 
